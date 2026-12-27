@@ -1,0 +1,33 @@
+id,level,question,gold,answer,pages_used,seconds,auto_hallucination_flag,score_0_1,notes
+1,easy,Which department offers the B.Tech AI and Data Science program in this document?,"Department of Data Science & Artificial Intelligence, NIT Kurukshetra",Department of Data Science & Artificial Intelligence,"1,4,2,25",3.41,False,1.0,
+2,easy,What are the total credits in Semester I?,21,24,"6,9,26,5",0.69,False,0.0,
+3,easy,How many credits is the Machine Learning course (CSIC 301)?,4 credits (L/T/P 3/0/2),4,"37,48,52,17",3.43,False,1.0,
+4,easy,What is the course code of Large Language Models?,DSPC 304,DSPC 304,"52,52,52,53",15.49,False,1.0,
+5,easy,Which programming language is taught in Problem Solving and Programming Skills-I (CSIC 101)?,C language,C language,"8,13,37,9",0.59,False,1.0,
+6,easy,Which courses are offered as Program Elective-I?,"Information Retrieval, Game Theory and Applications, Full Stack Development","DSPE 302 Information Retrieval
+DSPE 304 Game Theory and Applications
+DSPE 306 Full Stack Development","6,7,1,3",4.15,False,1.0,
+7,easy,What are the total credits in Semester V?,24,22,"6,7,57,5",0.46,False,0.0,
+8,easy,What is the prerequisite for the Deep Learning course (DSPC 300)?,Machine Learning,The prerequisite for the Deep Learning course (DSPC 300) is Machine Learning.,"48,52,41,28",1.15,False,1.0,
+9,easy,For students admitted in which academic year is this scheme applicable?,2024-25,2024-25,"5,7,5,1",3.64,False,1.0,
+10,easy,What is the first textbook listed for the Artificial Intelligence course (DSPC 204)?,"Russell and Norvig, Artificial Intelligence: A Modern Approach, 4th Edition, 2022","Stuart J. Russell and Peter Norvig, Artificial Intelligence A Modern Approach, Prentice Hall, Fourth Edition, 2022.","32,34,48,10",1.62,False,1.0,
+11,hard,List the courses in Semester IV and the total credits.,"Optimization Techniques, Data Mining and Analytics, Data Handling and Visualization, Artificial Intelligence, Database Management Systems, plus NCC/Sports/Yoga and NSS/Club; total 19 credits","For Semester IV:
+- SWNC 102 NSS/Club/Technical Societies: 2 credits
+- Total Credits: 26","6,5,7,5",1.37,False,0.0,
+12,hard,"Which semester contains Deep Learning, Distributed Computing and Large Language Models, and what are its total credits?","Semester VI, 22 credits","SEMESTER -VI
+Total Credits 22","52,48,49,7",0.79,False,1.0,
+13,hard,What topics does Unit 4 of the Large Language Models course cover?,"LLM applications, retrieval and evaluation: information retrieval, dense vector retrieval, RAG, machine translation, beam search, bias and ethics, explainability, overview of foundation models","Unit 4 of the Large Language Models course covers LLM Applications, Retrieval, and Evaluation.","52,52,52,53",0.98,False,0.5,
+14,hard,Which concurrency control techniques are covered in the DBMS course?,"Lock-based protocols, deadlock and starvation handling, timestamp-based protocols, validation-based protocols","Concurrency control techniques are covered in the course, specifically mentioning lock-based protocols, timestamp-based protocols, and validation-based protocols.","35,36,35,41",1.18,False,0.5,
+15,hard,Which clustering algorithms and validation metrics appear in the Data Mining and Analytics course?,"K-Means, Fuzzy C-Means, hierarchical, DBSCAN; Silhouette Coefficient and DB-Index","K-Means and Fuzzy C-Means, Silhouette Coefficient","28,19,28,29",1.92,False,0.5,
+16,hard,Compare the credits and L/T/P of Data Structures and Digital System Design.,Data Structures: 4 credits (3/0/2); Digital System Design: 3 credits (3/0/0),NOT_IN_DOCUMENT,"9,14,22,24",0.68,False,0.0,
+17,hard,"Which course lists Data Mining and Analytics as its prerequisite, and which big data technologies does it cover in Unit 5?","Big Data Analytics; Hadoop stack, MapReduce, Apache Spark, PySpark MLlib, Apache Flink, Apache Kafka",NOT_IN_DOCUMENT,"39,40,28,28",0.6,False,0.0,
+18,hard,"Compare Programming using Python and Web Design in credits, and say how Web Design is evaluated.",Python: 4 credits (3/0/2); Web Design: 2 credits (1/0/2) and treated as a practical course,"Programming using Python has 4 credits, while Web Design has 2 credits.
+
+Web Design is evaluated based on knowledge of basic principles of web site design, design proficiency of websites adhering to current web standards (HTML, XML, CSS), knowledge of various scripting languages, and understanding of web essentials such as HTML, XHTML, CSS, and web architecture.","13,12,11,11",2.42,False,0.5,
+19,hard,"What are the prerequisites of Security and Privacy in Artificial Intelligence, and which elective group does it belong to?","Basics of AI, Machine Learning and Computer Networks; Program Elective-II","The prerequisites for Security and Privacy in Artificial Intelligence are Basics of Artificial Intelligence, Machine Learning, and Computer Networks. The course belongs to the DE (Degree Examination) group.","59,60,59,60",1.41,False,0.5,
+20,hard,Which courses in the scheme are related to retrieval-augmented generation or information retrieval?,Large Language Models (covers RAG) and Information Retrieval (Program Elective-I),NOT_IN_DOCUMENT,"54,54,55,55",0.61,False,0.0,
+21,unanswerable,What is the annual tuition fee for this program?,NOT_IN_DOCUMENT,NOT_IN_DOCUMENT,"3,1,41,2",0.59,False,1.0,
+22,unanswerable,Who is the Head of the Department?,NOT_IN_DOCUMENT,NOT_IN_DOCUMENT,"25,2,43,33",3.13,False,1.0,
+23,unanswerable,What is the average placement package of graduates?,NOT_IN_DOCUMENT,NOT_IN_DOCUMENT,"6,3,64,17",14.64,False,1.0,
+24,unanswerable,How many seats are available in the program?,NOT_IN_DOCUMENT,NOT_IN_DOCUMENT,"6,7,1,64",0.51,False,1.0,
+25,unanswerable,What is the NIRF rank of the institute?,NOT_IN_DOCUMENT,NOT_IN_DOCUMENT,"43,25,33,2",0.33,False,1.0,

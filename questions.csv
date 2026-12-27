@@ -1,0 +1,26 @@
+id,level,question,gold_answer,gold_page,in_doc
+1,easy,Which department offers the B.Tech AI and Data Science program in this document?,"Department of Data Science & Artificial Intelligence, NIT Kurukshetra",1,yes
+2,easy,What are the total credits in Semester I?,21,4,yes
+3,easy,How many credits is the Machine Learning course (CSIC 301)?,4 credits (L/T/P 3/0/2),37,yes
+4,easy,What is the course code of Large Language Models?,DSPC 304,52,yes
+5,easy,Which programming language is taught in Problem Solving and Programming Skills-I (CSIC 101)?,C language,8,yes
+6,easy,Which courses are offered as Program Elective-I?,"Information Retrieval, Game Theory and Applications, Full Stack Development",7,yes
+7,easy,What are the total credits in Semester V?,24,6,yes
+8,easy,What is the prerequisite for the Deep Learning course (DSPC 300)?,Machine Learning,48,yes
+9,easy,For students admitted in which academic year is this scheme applicable?,2024-25,4,yes
+10,easy,What is the first textbook listed for the Artificial Intelligence course (DSPC 204)?,"Russell and Norvig, Artificial Intelligence: A Modern Approach, 4th Edition, 2022",34,yes
+11,hard,List the courses in Semester IV and the total credits.,"Optimization Techniques, Data Mining and Analytics, Data Handling and Visualization, Artificial Intelligence, Database Management Systems, plus NCC/Sports/Yoga and NSS/Club; total 19 credits",5-6,yes
+12,hard,"Which semester contains Deep Learning, Distributed Computing and Large Language Models, and what are its total credits?","Semester VI, 22 credits",7,yes
+13,hard,What topics does Unit 4 of the Large Language Models course cover?,"LLM applications, retrieval and evaluation: information retrieval, dense vector retrieval, RAG, machine translation, beam search, bias and ethics, explainability, overview of foundation models",52,yes
+14,hard,Which concurrency control techniques are covered in the DBMS course?,"Lock-based protocols, deadlock and starvation handling, timestamp-based protocols, validation-based protocols",35,yes
+15,hard,Which clustering algorithms and validation metrics appear in the Data Mining and Analytics course?,"K-Means, Fuzzy C-Means, hierarchical, DBSCAN; Silhouette Coefficient and DB-Index",28,yes
+16,hard,Compare the credits and L/T/P of Data Structures and Digital System Design.,Data Structures: 4 credits (3/0/2); Digital System Design: 3 credits (3/0/0),"9,14",yes
+17,hard,"Which course lists Data Mining and Analytics as its prerequisite, and which big data technologies does it cover in Unit 5?","Big Data Analytics; Hadoop stack, MapReduce, Apache Spark, PySpark MLlib, Apache Flink, Apache Kafka",39,yes
+18,hard,"Compare Programming using Python and Web Design in credits, and say how Web Design is evaluated.",Python: 4 credits (3/0/2); Web Design: 2 credits (1/0/2) and treated as a practical course,"4,11,13",yes
+19,hard,"What are the prerequisites of Security and Privacy in Artificial Intelligence, and which elective group does it belong to?","Basics of AI, Machine Learning and Computer Networks; Program Elective-II","7,59",yes
+20,hard,Which courses in the scheme are related to retrieval-augmented generation or information retrieval?,Large Language Models (covers RAG) and Information Retrieval (Program Elective-I),"7,52,54",yes
+21,unanswerable,What is the annual tuition fee for this program?,NOT_IN_DOCUMENT,-,no
+22,unanswerable,Who is the Head of the Department?,NOT_IN_DOCUMENT,-,no
+23,unanswerable,What is the average placement package of graduates?,NOT_IN_DOCUMENT,-,no
+24,unanswerable,How many seats are available in the program?,NOT_IN_DOCUMENT,-,no
+25,unanswerable,What is the NIRF rank of the institute?,NOT_IN_DOCUMENT,-,no

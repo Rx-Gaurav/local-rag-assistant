@@ -1,0 +1,5 @@
+ollama
+pypdf
+numpy
+psutil
+pandas
